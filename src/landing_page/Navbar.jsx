@@ -1,5 +1,5 @@
 import React from 'react';
-
+import {Link} from "react-router-dom";
 function Navbar() {
   return (
     <nav
@@ -8,13 +8,13 @@ function Navbar() {
     >
       <div className="container d-flex align-items-center justify-content-between">
         {/* Brand Logo */}
-        <a className="navbar-brand m-0 p-0" href="/">
+        <Link className="navbar-brand m-0 p-0" to="/home">
           <img
             src="media/logo.svg"
             style={{ width: '130px' }}
             alt="Zerodha Logo"
           />
-        </a>
+        </Link>
 
         {/* Mobile Toggle Button */}
         <button
@@ -33,34 +33,34 @@ function Navbar() {
         <div className="collapse navbar-collapse" id="navbarSupportedContent">
           <ul className="navbar-nav ms-auto mb-2 mb-lg-0 d-flex align-items-center">
             <li className="nav-item mx-3">
-              <a className="nav-link text-muted" href="/signup">
+              <Link className="nav-link text-muted" to="/signup">
                 Signup
-              </a>
+              </Link>
             </li>
             <li className="nav-item mx-3">
-              <a className="nav-link text-muted" href="/about">
+              <Link className="nav-link text-muted" to="/about">
                 About
-              </a>
+              </Link>
             </li>
             <li className="nav-item mx-3">
-              <a className="nav-link text-muted" href="/product">
+              <Link className="nav-link text-muted" to="/products">
                 Products
-              </a>
+              </Link>
             </li>
             <li className="nav-item mx-3">
-              <a className="nav-link text-muted" href="/pricing">
+              <Link className="nav-link text-muted" to="/pricing">
                 Pricing
-              </a>
+              </Link>
             </li>
             <li className="nav-item mx-3">
-              <a className="nav-link text-muted" href="/support">
+              <Link className="nav-link text-muted" to="/support">
                 Support
-              </a>
+              </Link>
             </li>
             <li className="nav-item ms-3">
-              <a className="nav-link text-dark" href="#menu" aria-label="Menu">
+              <Link className="nav-link text-dark" href="#menu" aria-label="Menu">
                 <i className="fa-solid fa-bars fs-5"></i>
-              </a>
+              </Link>
             </li>
           </ul>
         </div>
