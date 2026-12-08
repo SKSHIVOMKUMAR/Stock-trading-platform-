@@ -1,9 +1,15 @@
 import React from "react";
+import LeftSection from "./LeftSection";
+import RightSection from "./RightSection";
+import Universe from "./Universe";
 
 function Product() {
   return (
     <>
-      <h1>Product</h1>
+      <Hero/>
+      <LeftSection/>
+      <RightSection/>
+      <Universe/>
     </>
   );
 }
