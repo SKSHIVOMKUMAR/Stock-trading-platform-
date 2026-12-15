@@ -1,9 +1,13 @@
 import React from "react";
 
 function Hero() {
-  return <> 
-  <h1>Hero</h1>;
-  </>
+  return (
+    <div className="container"> 
+   <h1>Technology </h1>
+   <h3> Sleek, modern and intuitive trading platforms</h3>
+   <p>Check out our<a href='' style = {{tetDecoration:"none"}}></a> investment offerings <i class= "fa fa-long-arrow-right" aria-hidden = "true"></i> </p>
+    </div>
+  )
 }
 
 export default Hero;
